@@ -1,11 +1,15 @@
-# Masterclass Black Friday — DM Empresarial
+# Masterclass DM Empresarial
 
-Landing page oficial da Masterclass Black Friday, edição de 4 de novembro de 2026 às 20h (horário de Brasília).
+Landing page oficial da Masterclass de Natal, edição de 2 de dezembro de 2026 às 20h (horário de Brasília).
+
+A página da edição anterior (Masterclass Black Friday, 4 de novembro de 2026) fica arquivada em `site/black-friday/index.html`, acessível em `masterclassdm.com.br/black-friday`.
 
 ## Estrutura
-- `site/index.html` — página principal, destinada a `masterclassdm.com.br`.
+- `site/index.html` — página principal (Masterclass de Natal), destinada a `masterclassdm.com.br`. Os botões levam direto ao grupo do WhatsApp.
+- `site/black-friday/index.html` — edição anterior, arquivada.
+- Para mudar a data da aula: constante `EVENT_START` no início do `<script>` de `site/index.html`, além dos textos "2 de dezembro" da página.
 - `obrigado/index.html` — página de agradecimento, destinada a `obrigado.masterclassdm.com.br`.
-- Os botões da página principal levam ao subdomínio de agradecimento.
+- Na edição Black Friday, os botões levavam ao subdomínio de agradecimento.
 - Após **2 segundos**, o visitante é enviado ao grupo oficial do WhatsApp, com opção manual caso o navegador não redirecione.
 
 ## Hospedagem
